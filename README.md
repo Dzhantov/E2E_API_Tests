@@ -30,7 +30,9 @@ Test environment:
 
 Environment: Staging 
 
-Dependencies: Installed app on the company used for testing, in draft mode with configured webhooks 
+Dependencies: Installed app on the company used for testing, in draft mode with configured webhooks.
+
+!!!!!   NOTE: For some of the tests there are hardcoded IDs such as company ID, enterprise ID etc in the Global.js file. Before runing the tests, make sure to reaplce them with valid IDs related to the app and enterprise that are used for testing. 
 
 All data (created resources, users, companies, branches) required for the tests, is deleted after the execution of the tests 
 

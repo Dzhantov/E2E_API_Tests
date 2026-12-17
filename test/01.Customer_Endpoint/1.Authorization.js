@@ -1,12 +1,10 @@
-import dotenv from 'dotenv';
-dotenv.config();
 import { expect } from 'chai';
 import { setAccessToken, setRefreshToken, setExpires, getBaseUrl} from '../Globals.js';
 
 
 const jsonData = {
-  appid: process.env.APP_ID,
-  appsecret: process.env.APP_SECRET
+  appid: "example-app-id",
+  appsecret: "example-app-secret"
 }
 
 describe("Authorization", function(){
@@ -22,7 +20,6 @@ describe("Authorization", function(){
                 },
                 body: JSON.stringify(jsonData)
             }; 
-            //console.log(process.env.APP_SECRET, process.env.APP_ID)
             let response = await fetch(`${getBaseUrl()}v1/auth/token`, options);
             let responseBody = await response.json();
             

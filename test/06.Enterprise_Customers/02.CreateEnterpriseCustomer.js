@@ -21,19 +21,19 @@ describe('Create enterprise customer', function(){
                 "customfields": [
                   
                     {
-                        "id": "6744ceba78a08f1717acdbb1",
+                        "id": "000000000000000000000004",
                         "value": `Global Customer`
                     },
                     {
-                        "id": "6744ceba78a08f1717acdbb2",
+                        "id": "000000000000000000000005",
                         "value": `API Tests`
                     },
                     {
-                        "id": "6744cebb78a08f1717acdbb3",
+                        "id": "000000000000000000000006",
                         "value": `testapi${random}l@mail.com`
                     },
                     { 
-                        "id": "6744cebb78a08f1717acdbb4", 
+                        "id": "000000000000000000000007",
                         "value": "{\"number\":\"123456789\",\"country\":\"DE\"}"
                     }
                 ]

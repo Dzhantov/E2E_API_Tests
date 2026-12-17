@@ -18,7 +18,7 @@ describe('Update enterprise customer', function(){
             body: JSON.stringify({
                 "customfields": [
                     {
-                        "id": "6744ceba78a08f1717acdbb1",
+                        "id": "000000000000000000000004",
                         "value": "First Name Edited"
                     }
                 ]

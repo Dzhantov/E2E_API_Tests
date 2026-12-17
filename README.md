@@ -44,4 +44,4 @@ npm test (with the current configuration of the package.json() file)
 =======
 # E2E_API_Tests
 E2E API automation tests with JavaScript and Mocha/Chai for assertions
->>>>>>> f3fb5e7f8b8f31b1177ecae57e796f24d0d3c60d
+

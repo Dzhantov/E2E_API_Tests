@@ -133,6 +133,6 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://www.gitlab.timify.io/development/quality-assurance/developer-api-e2e-tests/"
+    "url": "https://sample-repository.invalid/example-project.git"
   }
 }

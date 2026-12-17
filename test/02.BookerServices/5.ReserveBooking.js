@@ -30,7 +30,6 @@ describe("Reserve Booking", function () {
         };
         response = await fetch(`${Globals.getBaseUrl()}v1/booker-services/reservations`, options);
         reservedBooking = await response.json();
-        //console.log("Reserved Booking: ", reservedBooking);
         
         Globals.setBookingId(reservedBooking.data.id);
         Globals.setBookingSecret(reservedBooking.data.secret);

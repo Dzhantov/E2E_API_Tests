@@ -28,15 +28,15 @@ describe('Confirm Booking', function(){
                 "company_id": `${getCompanyId()}`,
                 'secret': `${getBookingSecret()}`,
                 'fields': [ {
-                    "id": "67458a745fd82371b8033d39",
+                    "id": "000000000000000000000001",
                     "value": "TEst111"
                 },
                 {
-                    "id": "67458a745fd82371b8033d3f",
+                    "id": "000000000000000000000002",
                     "value": "Test122"
                 },
                 {
-                    "id": "67458a745fd82371b8033d38",
+                    "id": "000000000000000000000003",
                     "value": "test@mail.com"
                 }]
             })

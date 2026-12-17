@@ -1,3 +1,5 @@
+> **Note:** All project URLs, IDs, and credentials shown in this repository are fictional test values, The previous removed ids were similar by structure to real ids which ccaused a confusion, now it is clear that all hardcoded values are for testing purposes only (not valid). The API URL uses a reserved .invalid domain and cannot reach a real service.
+
 <<<<<<< HEAD
 E2E API Tests – TIMIFY 
 
